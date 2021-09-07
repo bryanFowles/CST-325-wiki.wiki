@@ -1,0 +1,1 @@
+this first week we learned about vectors.
