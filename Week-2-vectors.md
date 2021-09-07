@@ -1,1 +1,5 @@
-this first week we learned about vectors.
+this first week we learned about vectors. Last semester I had to use very little math, so this and last week I have been getting the rust off of my math skills. I have been focusing on all the equations and rules of the vectors but I still need to have more practice with them before I have vectors down. I will have to work on this in the coming weeks and make sure to use the terminology so I could learn as fast as possible.  
+
+This week was harder than I expected after the class lecture. I did struggle through the last half of the homework assignment. Procrastination did play a part in it and also I really need to practice my JavaScript. In many of the functions I had the right idea but I had bad syntax and it took me too long to figure out what I was doing wrong.
+ 
+Some things we learned related to vectors are points and displacement. Specifically how both or one of each effects another. We learned about the equations for addition, subtraction, multiplication of these vectors. Also how to find magnitude and direction and what they are. We also had many terms  like span, basis vector, unit vector that I will memorize and understand better.    
