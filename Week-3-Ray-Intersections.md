@@ -4,4 +4,4 @@ We were introduced to many equations this week. One of them was the most conveni
 
 Other than equations we learned about the possibilities of intersection on a sphere. A ray can only intersect a sphere in 3 ways being 0, 1, 2 and the ray can be negative. If a ray starts in the sphere than it will have 2 intersections, one positive and one negative.
 
-For the homework, I struggled with the implementation of the math and how to code it.     
+For the homework, I struggled with the implementation of the math and how to code it. I feel like I am overthinking it and its currently not clicking with me at the moment. For the upcoming week I will start earlier then I did this week so I can attend office hours with questions.     
