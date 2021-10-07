@@ -1,1 +1,5 @@
-W
+This week we got into matrices and their transformations. I vaguely remember doing problems with matrices in high school but I'm years removed from what I was taught. But I know then I was taught just how to do the problems and did not have an understanding of how the transformations were changing the matrices, so the majority of this information was new to me.
+
+We learned what it means to be linear with matrices. Where this preserves the origin after transformation and lines remains parallel and evenly space. Id there is any curve it is not linear. We were also shown that the many transformation can happen to the matrix like transposition, inverse, and all the basic operations.
+
+My partner and I worked well in this weeks homework. The first time we meet up for this assignment, we only worked on the "B" functions. We completed all of them in about an hour. We meet up a second time to complete the "A" portion and that took us about the same time as the first meet up. The first problem we encountered was
