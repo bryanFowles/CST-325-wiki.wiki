@@ -1,1 +1,1 @@
-w
+This week we learned about the Rasterization pipeline. Like many topics in this class, this was the first time learning about the approach and learning about all the terms for it. I took my time on the quiz and got an alright score but I still feel like am not fully understanding the process. I will still continue to review this topic and it looks like we have another week of discussing this, which will I will only benefit from.   
