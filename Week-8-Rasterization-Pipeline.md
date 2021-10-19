@@ -2,5 +2,5 @@ This week we learned about the Rasterization pipeline. Like many topics in this 
 
 One of the new terms I learn is voxels. It is a 3d pixel that which volume can be visualized, which is something I never considered. Another term is the polygon mesh. I recognized the polygon mesh but now I learned how they would be developed and the reasons why they will always be made up of triangles and not other shapes.
 
-Some other things I learn are that rasterization iterates through objects first and then proceeds to pixels whereas raycasting iterates through pixels and then processes objects.
+Some other things I learn are that rasterization iterates through objects first and then proceeds to pixels whereas raycasting iterates through pixels and then processes objects. We learned about which matrix transformations are related to their reference frame an this is an area I could review and understand better. We also learned about the painters algorithm which renders objects from back to front. I believe this is a reason way in games there are sometimes clipping issues within the graphics.   
 
