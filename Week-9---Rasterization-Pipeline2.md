@@ -5,4 +5,4 @@ Next working on the camera was the most difficult part of the assignment for me.
 This was the end result.
 https://giphy.com/gifs/hNVH4taaAAsRvX1a43
 
-In class I did like working on the shader site with the bunny. I should took the
+In class I did like working on the shader site with the bunny, it was a nice change of pace. I should of taken a picture of the end result. It had yellow, blue, and white stipes, each color pulsating at different speeds and color intensities. The bunny was expanding to almost a cycle and then imploding into sharp points(best way I can describe it).  
