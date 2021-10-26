@@ -1,1 +1,2 @@
-w
+This week we continued learning the rasterization pipeline and intro to webgl. Working with my partner, this weeks assignment went pretty smoothly. We normally have a couple of the first todos done before we meet up to work on the rest. While we were working on the assignment, it took up to todo 8 while we were screen sharing for me to realize I didnt have the plane. This was the first problem I ran into and after about 10 minutes of backtracking, I realized I skipped todo 2 by mistake. 
+  
