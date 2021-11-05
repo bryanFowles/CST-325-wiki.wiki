@@ -1,1 +1,1 @@
-w
+This week we learned about and applied texturing and transparency. I think from playing video games many of these terms were familiar but never thought about the detail and techniques that went into applying them. My partner and I did need the full ten days to complete the homework assignment because of that I believe it was a good amount of time to be given for it.
