@@ -2,7 +2,7 @@ This week we learned about and applied texturing and transparency. I think from 
 
 My first hiccup in the assignment was in the first Todo because I forgot that the view matrix was the inverse of the camera world matrix and so I wasn't applying the inverse function. It took a few minutes of research to figure out this problem. Following the text book and other resources in the module, it had gone well through most of the assignment. When my partner and I had a small issue when applying Todo 4. When setting up the texture for the quad, we followed the text but the we got many warnings and kept breaking the program. Wasn't until we used the Mozilla resource the program worked but it was almost identical code.
 
-The hardest part for us was applying the painter's algorithm within the program.
+The hardest part for us was applying the painter's algorithm within the program. When we tried coding it the red side was transparent but was acting like a solid object and blue side was transparent. We tried different methods of what we thought was the right way and this took a lot of our time. What we change to get the program to work correctly, was that first we called a camera position and subtract point for the camera. 
 
 A gif of the problem and the fixed result: 
 https://media.giphy.com/media/SIJCyCRpQlQGsXxQTp/giphy.gif  
