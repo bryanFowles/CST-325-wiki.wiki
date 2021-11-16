@@ -4,6 +4,8 @@ One of the first problems we encountered was having the lambert term and specula
 
 Another issue we ran into was applying the phong term. When we did there would be the reflection light only in the center of the world and did not more. We solved this by separating the equation to make sure we were applying it right. I believe we had the diffuse color incorrect to because we had it multiplied by something other then albedo and this was also contributing to the effect.
 
+The last problem that stump us was how to change the light position and make it rotate. We did not get passed this problem. The light started underneath the plane and would rotate in a figure eight like way
+
 
 assignment pictures 
 https://giphy.com/gifs/bxfGoTnZyj8OUkQRsP  
